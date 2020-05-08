@@ -1,0 +1,1 @@
+(Unidad de control). Este modulo tiene como salidas los selectores y habilitadores de otros modulos. Su función es que dependiendo de el opcode de la instrucción manda señales a los demás módulos para hacer determinadas acciones.
