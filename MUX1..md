@@ -1,0 +1,1 @@
+Recibe la señal regDst de UC, si es 1 manda rd a writeRegistrer, si no, manda rt.
