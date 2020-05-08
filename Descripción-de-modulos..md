@@ -1,4 +1,4 @@
-**Ciclo fetch.**
+**Ciclo fetch**
 
 **PC**: cada subida de señal de reloj, si la entrada es mayor o igual a 0, la manda a la salida, si no, manda 0.
 **ADD**: recibe una señal del pc y devuelve la señal más 4.
