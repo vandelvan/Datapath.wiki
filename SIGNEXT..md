@@ -1,0 +1,1 @@
+(Sign extension). Recibe un dato de 16 bits y lo manda a la salida como uno de 32 bits tomando en cuanta que si su bit mas significativo es 1, agrega 16 bits 1 a la izquierda, y es 0, agrega 0 de igual manera.
