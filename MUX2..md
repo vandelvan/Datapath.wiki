@@ -1,0 +1,1 @@
+Tiene como señal selectora ALUsrc, que viene de UC, si es 1 manda como salida lo que viene de SIGnEXT, si no, manda rd2(readData2).
