@@ -1,0 +1,1 @@
+Operación and de las señales branch de UC y zf de ALU, indica si habrá un salto de instrucción o no. Señal selectora de MUX5.
