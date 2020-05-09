@@ -1,12 +1,20 @@
 | **INSTRUCCIÓN**  | **TIPO** | **SINTAXIS** | **COMENTARIO** | **OPCODE[31:26]** | **FUNCTION[5:0]** |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Add  | R  | Add $rd,$rs,$rt  | Suma los registros RT y RS y los guarda en RD  | 000000 | 100000 |
-| Sub  | R  | Sub $rd,$rs,$rt  | Resta el registro RT a RS y los guarda en RD  | 000000 | 100010 |
-| Mul  | R  | Mul $rd,$rs,$rt  | Multiplica los registro RT y RS y los guarda en RD  | 000000 | 000010 |
-| Div  | R  | Div $rd,$rs,$rt  | Divide el registro RT a RS y los guarda en RD  | 000000 | 011010 |
-| Or  | R  | Or $rd,$rs,$rt  | Hace comparación lógica bitwise OR entre RT y RS y lo va guardando en RD  | 000000 | 100101 |
-| Nor  | R  | Nor $rd,$rs,$rt  | Hace comparación lógica bitwise OR entre RT y RS, lo invierte y lo va guardando en RD  | 000000 | 100111 |
-| And  | R  | And $rd,$rs,$rt  | Hace comparación lógica bitwise AND entre RT y RS y lo va guardando en RD  | 000000 | 100100 |
-| Xor  | R  | Xor $rd,$rs,$rt  | Hace comparación lógica bitwise XOR entre RT y RS, lo invierte y lo va guardando en RD  | 000000 | 100110 | 
-| Nop  | R  | Nop  | No hace nada  | 000000 | 000000 |
-| Slt  | R  | Slt $rd,$rs,$rt  | Hace comparación si RT es mayor a RS, el valor booleano de la comparación lo guarda en RD  | 000000 | 101010 |
+| ADD  | R  | ADD $rd,$rs,$rt  | Suma los registros RT y RS y los guarda en RD  | 000000 | 100000 |
+| SUB  | R  | SUB $rd,$rs,$rt  | Resta el registro RT a RS y los guarda en RD  | 000000 | 100010 |
+| MUL  | R  | MUL $rd,$rs,$rt  | Multiplica los registro RT y RS y los guarda en RD  | 000000 | 000010 |
+| DIV  | R  | DIV $rd,$rs,$rt  | Divide el registro RT a RS y los guarda en RD  | 000000 | 011010 |
+| OR  | R  | OR $rd,$rs,$rt  | Hace comparación lógica bitwise OR entre RT y RS y lo va guardando en RD  | 000000 | 100101 |
+| NOR  | R  | NOR $rd,$rs,$rt  | Hace comparación lógica bitwise OR entre RT y RS, lo invierte y lo va guardando en RD  | 000000 | 100111 |
+| AND  | R  | AND $rd,$rs,$rt  | Hace comparación lógica bitwise AND entre RT y RS y lo va guardando en RD  | 000000 | 100100 |
+| XOR  | R  | XOR $rd,$rs,$rt  | Hace comparación lógica bitwise XOR entre RT y RS, lo invierte y lo va guardando en RD  | 000000 | 100110 | 
+| NOP  | R  | NOP  | No hace nada  | 000000 | 000000 |
+| SLT  | R  | SLT $rd,$rs,$rt  | Hace comparación si RT es mayor a RS, el valor booleano de la comparación lo guarda en RD  | 000000 | 101010 |
+| BITSWAP  | R  | BITSWAP $rd,$rt  | Invierte los bits de RT y los guarda en la misma posición en RD  | 011111 | 100000 |
+| J | J | J Objetivo | Hace un salto hasta la instruccion calculada | 000010 | NULL |
+| ADDI  | I  | ADDI $rt,$rs,inmediate  | Suma el registro RS y el dato inmediato y lo guarda en RT  | 001000 | NULL |
+| ANDI  | I  | ANDI $rt,$rs,inmediate  | Hace comparación lógica bitwise AND entre RS y el dato inmediato y lo va guardando en RT  | 001100 | NULL |
+| ORI  | I  | ORI $rt,$rs,inmediate  | Hace comparación lógica bitwise OR entre RS y el dato inmediato y lo va guardando en RT  | 001101 | NULL |
+| SLTI  | I  | SLTI $rt,$rs,inmediate  | Hace comparación si RS es mayor al dato inmediato y, el valor booleano de la comparación lo guarda en RT  | 001010 | NULL |
+| BEQ  | I  | BEQ $rt,$rs,compensador  | Hace comparación si RS es igual a RT y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000100 | NULL |
+| BGEZ  | I  | BGEZ $rs,compensador  | Hace comparación si RS es igual o mayor a 0 y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000001 | NULL |
