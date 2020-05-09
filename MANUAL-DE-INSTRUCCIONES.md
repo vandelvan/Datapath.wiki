@@ -18,3 +18,5 @@
 | SLTI  | I  | SLTI $rt,$rs,inmediate  | Hace comparación si RS es mayor al dato inmediato y, el valor booleano de la comparación lo guarda en RT  | 001010 | NULL |
 | BEQ  | I  | BEQ $rt,$rs,compensador  | Hace comparación si RS es igual a RT y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000100 | NULL |
 | BGEZ  | I  | BGEZ $rs,compensador  | Hace comparación si RS es igual o mayor a 0 y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000001 | NULL |
+| LW  | I  | LW $rt,$rs,compensador  | Suma lo que haya en el registro $RS con el dato inmediato, para obtener una dirección en la MD y el dato de esa dirección, guardarlo en RT  | 100011 | NULL |
+| SW  | I  | SW $rt,$rs,compensador  | Suma lo que haya en el registro $RS con el dato inmediato, para obtener una dirección, el dato de RT se guardará en la MD con la dirección calculada | 101011 | NULL |
