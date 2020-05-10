@@ -1,0 +1,1 @@
+Multiplexor que recibe la señal memtoReg de UC como selector, si es 1, deja pasar readData de dataMemory, si no, deja pasar aluResult.
