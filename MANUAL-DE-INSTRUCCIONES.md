@@ -15,7 +15,9 @@
 | ADDI  | I  | ADDI $rt,$rs,inmediate  | Suma el registro RS y el dato inmediato y lo guarda en RT  | 001000 | NULL |
 | ANDI  | I  | ANDI $rt,$rs,inmediate  | Hace comparación lógica bitwise AND entre RS y el dato inmediato y lo va guardando en RT  | 001100 | NULL |
 | ORI  | I  | ORI $rt,$rs,inmediate  | Hace comparación lógica bitwise OR entre RS y el dato inmediato y lo va guardando en RT  | 001101 | NULL |
+| XORI  | I  | XORI $rt,$rs,inmediate  | Hace comparación lógica bitwise XOR entre RS y el dato inmediato y lo va guardando en RT  | 001110 | NULL |
 | SLTI  | I  | SLTI $rt,$rs,inmediate  | Hace comparación si RS es mayor al dato inmediato y, el valor booleano de la comparación lo guarda en RT  | 001010 | NULL |
+| B  | I  | BEQ compensador  | Suma el compensador * 4 al PC para dar saltos sin ninguna condicion  | 000100 | NULL |
 | BEQ  | I  | BEQ $rt,$rs,compensador  | Hace comparación si RS es igual a RT y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000100 | NULL |
 | BGEZ  | I  | BGEZ $rs,compensador  | Hace comparación si RS es igual o mayor a 0 y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000001 | NULL |
 | LW  | I  | LW $rt,$rs,compensador  | Suma lo que haya en el registro $RS con el dato inmediato, para obtener una dirección en la MD y el dato de esa dirección, guardarlo en RT  | 100011 | NULL |
