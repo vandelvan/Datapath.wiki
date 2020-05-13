@@ -4,6 +4,7 @@
 | SUB  | R  | SUB $rd,$rs,$rt  | Resta el registro RT a RS y los guarda en RD  | 000000 | 100010 |
 | MUL  | R  | MUL $rd,$rs,$rt  | Multiplica los registro RT y RS y los guarda en RD  | 000000 | 000010 |
 | DIV  | R  | DIV $rd,$rs,$rt  | Divide el registro RT a RS y los guarda en RD  | 000000 | 011010 |
+| MOD  | R  | DIV $rd,$rs,$rt  | Saca el modulo del registro RT entre RS y los guarda en RD  | 000000 | 011011 |
 | OR  | R  | OR $rd,$rs,$rt  | Hace comparación lógica bitwise OR entre RT y RS y lo va guardando en RD  | 000000 | 100101 |
 | NOR  | R  | NOR $rd,$rs,$rt  | Hace comparación lógica bitwise OR entre RT y RS, lo invierte y lo va guardando en RD  | 000000 | 100111 |
 | AND  | R  | AND $rd,$rs,$rt  | Hace comparación lógica bitwise AND entre RT y RS y lo va guardando en RD  | 000000 | 100100 |
@@ -17,7 +18,7 @@
 | ORI  | I  | ORI $rt,$rs,inmediate  | Hace comparación lógica bitwise OR entre RS y el dato inmediato y lo va guardando en RT  | 001101 | NULL |
 | XORI  | I  | XORI $rt,$rs,inmediate  | Hace comparación lógica bitwise XOR entre RS y el dato inmediato y lo va guardando en RT  | 001110 | NULL |
 | SLTI  | I  | SLTI $rt,$rs,inmediate  | Hace comparación si RS es mayor al dato inmediato y, el valor booleano de la comparación lo guarda en RT  | 001010 | NULL |
-| B  | I  | BEQ compensador  | Suma el compensador * 4 al PC para dar saltos sin ninguna condicion  | 000100 | NULL |
+| B  | I  | BEQ compensador  | Suma el compensador * 4 al PC para dar saltos sin ninguna condicion  | 000010 | NULL |
 | BEQ  | I  | BEQ $rt,$rs,compensador  | Hace comparación si RS es igual a RT y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000100 | NULL |
 | BGEZ  | I  | BGEZ $rs,compensador  | Hace comparación si RS es igual o mayor a 0 y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000001 | NULL |
 | LW  | I  | LW $rt,$rs,compensador  | Suma lo que haya en el registro $RS con el dato inmediato, para obtener una dirección en la MD y el dato de esa dirección, guardarlo en RT  | 100011 | NULL |
