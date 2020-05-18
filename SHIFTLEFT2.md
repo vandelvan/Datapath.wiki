@@ -1,0 +1,1 @@
+Recibe una entrada de 32 bits por parte de Signextend que sera la dirección de branches, lo recorrera 2 bits, transformandolo sin ningun tipo de falla en un multiplo de 4, lo cual permitira seguir las instrucción de manera normal.
