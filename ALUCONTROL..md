@@ -17,7 +17,7 @@ Salida ops(selector de ALU).
 |0010|default|tipo R|NA|1111|
 |0011|xxxxxx|BEGZ|a >= 0|1011|
 |0100|xxxxxx|ANDI|&|0000|
-|0101|xxxxxx|ORI|(|)|0001|
+|0101|xxxxxx|ORI|(or)|0001|
 |0110|xxxxxx|SLTI|a<b|1001|
 |0111|xxxxxx|XORI|a^b|0111|
 |1000|xxxxxx|B|0|1111|
