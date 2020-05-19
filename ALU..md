@@ -1,7 +1,7 @@
 Tiene como señal selectora la salida de ALUCONTROL, realiza las operaciones de and, or, nor, suma, resta, multiplicación, división y menor, utilizando como operandos las señales provenientes de rr1 y rr2.
 
 Salida res.
-|selector|operación|
+|Selector|Operación|
 |--------|---------|
 |0000|a & b|
 |0001|a | b|
