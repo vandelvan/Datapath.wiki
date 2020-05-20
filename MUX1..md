@@ -1,1 +1,1 @@
-Recibe la señal regDst de UC, si es 1 manda rd a writeRegistrer, si no, manda rt.
+•	Recibe una señal llamada RegDst. En caso de 1 deja salir el dato RD a la direccion a escribir en INST_MEM, en caso contrario manda RT.
