@@ -9,9 +9,9 @@ El procesador mips tiene tipicamente 3 tipos de instrucciones generales:
 
 ![](https://i.stack.imgur.com/5rgyM.gif)
 
-•	Las instrucciones tipo R, se basan generalmente en hacer operaciones aritmético-lógicas con 2 datos recibidos desde direcciones implícitas en la instrucción y su resultado se guarda en otra dirección también implícita en la instrucción.
-•	Las instrucciones tipo I, son parecidas a la R, solo que ahora recibe una única dirección implícita en la dirección, y el otro dato se obtendrá directamente desde el campo de la instrucción llamado inmediate. También se usan este tipos de instrucciones para los branches, que funcionan para hacer saltos de instrucciones evaluando 2 datos.
-•	Las instrucciones tipo J, funcionan para hacer saltos sin evaluar nada, con estas instrucciones puede saltarse a cualquier parte del programa.
+* Las instrucciones tipo R, se basan generalmente en hacer operaciones aritmético-lógicas con 2 datos recibidos desde direcciones implícitas en la instrucción y su resultado se guarda en otra dirección también implícita en la instrucción.
+* Las instrucciones tipo I, son parecidas a la R, solo que ahora recibe una única dirección implícita en la dirección, y el otro dato se obtendrá directamente desde el campo de la instrucción llamado inmediate. También se usan este tipos de instrucciones para los branches, que funcionan para hacer saltos de instrucciones evaluando 2 datos.
+* Las instrucciones tipo J, funcionan para hacer saltos sin evaluar nada, con estas instrucciones puede saltarse a cualquier parte del programa.
 
 Con esto ejecuta distintas instrucciones (visualizables en el pdf) a traves de distintos modulos que lo componen, realizando tareas especificas, y creando asi el ciclo FETCH-DECODE-EXECUTE. 
 ## Historia Resumida
