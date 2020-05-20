@@ -1,5 +1,5 @@
 # Microprocessor without Interlocked Pipeline Stages
-Es un procesador tipo RISC, lo que significa que tiene un set de Instrucciones reducido, esto lo hace un procesador simple y facilmente entendible.
+Es un procesador de 32 bits tipo RISC, lo que significa que tiene un set de Instrucciones reducido, esto lo hace un procesador simple y facilmente entendible.
 
 ![](https://sites.google.com/site/arquitectura1500/_/rsrc/1464025419983/home/arquitectura-mips/800px-Pipeline_MIPS.png)
 
