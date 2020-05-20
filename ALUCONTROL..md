@@ -1,4 +1,4 @@
-Este modulo controla las operaciones que se realizaran en ALU teniendo en cuenta dos señales, aluOp y opf(func). La señal de mayor jerarquía es aluOp. Si aluOp es 10(señal correspondiente a instrucciones tipo R), basándonos en la señal func determinamos que operación realizará ALU, si es 00 ignora el func y manda a hacer una suma, si es 10 ignora func y manda hacer una resta.
+Este modulo decodifica la parte recibe por parte de la UC una señal de 4 bits, la cual usara para indicarle a la ALU que operacion realizar dependiendo de esta a traves de un case. Anidado con otro case que este recibe la parte de la instruccion llamada FUNCTION, podemos indicarle a la ALU que operacion realizar, esto para las instrucciones tipo R. El selector sera enviado a la ALU como 4 bits.
 
 Salida ops(selector de ALU).
 
