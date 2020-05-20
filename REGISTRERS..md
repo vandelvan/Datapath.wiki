@@ -1,1 +1,1 @@
-Banco de registros, si el enable es 1, escribe en la dirección wr(writeRegistrer) lo que proviene de la señal wd(writeData), además de que lee los datos en la posición rr1 y rr2 (readRegistrer 1 y 2), si no, solo lee los datos en la posición rr1 y rr2.
+Se encarga de ser el banco de registros. Recibe 2 direcciones de datos a leer, junto con 1 direccion a escribir, el dato a escribir y la señal que habilita el escribir(regWrite). Si el regWrite esta en 1, permitira escribir y leer, de lo contrario solo leera.
