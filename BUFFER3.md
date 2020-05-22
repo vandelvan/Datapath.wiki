@@ -1,8 +1,8 @@
 Este buffer forma parte de la fase de write back o de escritura en registros.
 
 Las señales de entrada que recibe son:
-*Reloj.
-*Señales de control.
+* clk.
+* Señales de control.
   * memToRegI.
   * regWriteI.
 * El dato leido de la memoria de datos.
