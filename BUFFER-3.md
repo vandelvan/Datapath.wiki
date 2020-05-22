@@ -1,0 +1,1 @@
+Este buffer forma parte de la fase de write back
