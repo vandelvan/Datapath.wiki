@@ -1,6 +1,7 @@
 Buffer que forma parte de la fase de acceso a la memoria.
 
 Este buffer recibe las siguientes señales como entrada:
+* Reloj.
 * Señales de control de la UC.
   * jumpI.
   * branchI.
