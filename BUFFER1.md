@@ -1,7 +1,17 @@
 Forma parte de la fase de ejecución de una instrucción.
 
 Recibe como entrada:
+*Reloj.
 * Las señales de control de UC.
+  *regDstI.
+  *jumpI.
+  *branchI.
+  *memReadI.
+  *memToRegI.
+  *aluOpI.
+  *memWriteI.
+  *aluSrcI.
+  *regWriteI.
 * La dirección de la próxima instrucción a ejecutar, proveniente de BUFFER0.
 * Dos datos provenientes de REGISTRERS.
 * El resultado del SIGNEXTEND.
