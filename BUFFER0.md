@@ -1,7 +1,7 @@
 Este buffer forma parte de la fase de decodificación.
 
 Recibe tres señales como entrada:
-* Reloj.
+* clk.
 * La dirección de la siguiente instrucción a ejecutar.
 * La instrucción que se ejecutará en las siguientes fases.
 
