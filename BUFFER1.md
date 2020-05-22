@@ -1,7 +1,7 @@
 Forma parte de la fase de ejecución de una instrucción.
 
 Recibe como entrada:
-*clk.
+* clk.
 * Las señales de control de UC.
   * regDstI.
   * jumpI.
