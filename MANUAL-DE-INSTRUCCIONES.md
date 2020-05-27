@@ -6,7 +6,7 @@
 | SUBU  | R  | SUBU $rd,$rs,$rt  | Resta el registro RT a RS y los guarda sin importarle el signo en RD  | 000000 | 100011 |
 | MUL  | R  | MUL $rd,$rs,$rt  | Multiplica los registro RT y RS y los guarda en RD  | 000000 | 000010 |
 | DIV  | R  | DIV $rd,$rs,$rt  | Divide el registro RT a RS y los guarda en RD  | 000000 | 011010 |
-| MOD  | R  | DIV $rd,$rs,$rt  | Saca el modulo del registro RT entre RS y los guarda en RD  | 000000 | 011011 |
+| MOD  | R  | MOD $rd,$rs,$rt  | Saca el modulo del registro RT entre RS y los guarda en RD  | 000000 | 011011 |
 | OR  | R  | OR $rd,$rs,$rt  | Hace comparación lógica bitwise OR entre RT y RS y lo va guardando en RD  | 000000 | 100101 |
 | NOR  | R  | NOR $rd,$rs,$rt  | Hace comparación lógica bitwise OR entre RT y RS, lo invierte y lo va guardando en RD  | 000000 | 100111 |
 | AND  | R  | AND $rd,$rs,$rt  | Hace comparación lógica bitwise AND entre RT y RS y lo va guardando en RD  | 000000 | 100100 |
