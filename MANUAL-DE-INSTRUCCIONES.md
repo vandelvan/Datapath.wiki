@@ -21,7 +21,7 @@
 | ANDI  | I  | ANDI $rt,$rs,inmediate  | Hace comparación lógica bitwise AND entre RS y el dato inmediato y lo va guardando en RT  | 001100 | NULL |
 | ORI  | I  | ORI $rt,$rs,inmediate  | Hace comparación lógica bitwise OR entre RS y el dato inmediato y lo va guardando en RT  | 001101 | NULL |
 | XORI  | I  | XORI $rt,$rs,inmediate  | Hace comparación lógica bitwise XOR entre RS y el dato inmediato y lo va guardando en RT  | 001110 | NULL |
-| SLTI  | I  | SLTI $rt,$rs,inmediate  | Hace comparación si RS es mayor al dato inmediato y, el valor booleano de la comparación lo guarda en RT  | 001010 | NULL |
+| SLTI  | I  | SLTI $rt,$rs,inmediate  | Hace comparación si el dato inmediato es mayor a RS y, el valor booleano de la comparación lo guarda en RT  | 001010 | NULL |
 | SLTIU  | I  | SLTIU $rt,$rs,inmediate  | Hace comparación si RS es mayor al dato inmediato y, el valor booleano de la comparación lo guarda sin importarle el signo en RT  | 001011 | NULL |
 | B  | I  | BEQ compensador  | Suma el compensador * 4 al PC para dar saltos sin ninguna condicion  | 000011 | NULL |
 | BEQ  | I  | BEQ $rt,$rs,compensador  | Hace comparación si RS es igual a RT y, en caso de que sea TRUE suma el compensador * 4 al PC para dar saltos, en caso de false, no hace nada.  | 000100 | NULL |
